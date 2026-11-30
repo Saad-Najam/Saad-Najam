@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "To lead the people, walk behind them."
+> "Remember to look up at the stars and not down at your feet."
 >
-> — Lao Tzu
+> — Stephen Hawking
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
