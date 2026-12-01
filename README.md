@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "Remember to look up at the stars and not down at your feet."
+> "He who leaves the game wins it."
 >
-> — Stephen Hawking
+> — Nicolas Chamfort
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
