@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "He who leaves the game wins it."
+> "Among the things you can give and still keep are your word, a smile, and a grateful heart."
 >
-> — Nicolas Chamfort
+> — Zig Ziglar
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
