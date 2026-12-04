@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "Among the things you can give and still keep are your word, a smile, and a grateful heart."
+> "Only the educated are free."
 >
-> — Zig Ziglar
+> — Epictetus
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
