@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "First learn the meaning of what you say, and then speak."
+> "To achieve, you need thought. You have to know what you are doing and that's real power."
 >
-> — Epictetus
+> — Ayn Rand
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
