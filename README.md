@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "To achieve, you need thought. You have to know what you are doing and that's real power."
+> "Identification with our mind causes thought to become compulsive."
 >
-> — Ayn Rand
+> — Eckhart Tolle
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
