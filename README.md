@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "Identification with our mind causes thought to become compulsive."
+> "A Rolling Stone Gathers No Moss."
 >
-> — Eckhart Tolle
+> — Publilius Syrus
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
