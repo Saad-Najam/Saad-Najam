@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "A Rolling Stone Gathers No Moss."
+> "The most efficient way of rendering the poor harmless is to teach them to want to imitate the rich."
 >
-> — Publilius Syrus
+> — Carlos Ruiz Zafon
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
