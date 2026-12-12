@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "Invisible things are the only realities."
+> "Behind every beautiful thing, there's some kind of pain."
 >
-> — Edgar Allan Poe
+> — Bob Dylan
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
