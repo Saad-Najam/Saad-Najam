@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "Nothing we see or hear is perfect. But right there in the imperfection is perfect reality."
+> "To some degree, you control your life by controlling your time."
 >
-> — Shunryu Suzuki
+> — Conrad Hilton
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
