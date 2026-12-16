@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "To some degree, you control your life by controlling your time."
+> "You don't have to be great to start, but you have to start to be great."
 >
-> — Conrad Hilton
+> — Zig Ziglar
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
