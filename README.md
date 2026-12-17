@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "You don't have to be great to start, but you have to start to be great."
+> "Great things are not done by impulse, but by a series of small things brought together."
 >
-> — Zig Ziglar
+> — Vincent van Gogh
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
