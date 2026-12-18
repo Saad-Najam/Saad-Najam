@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "Great things are not done by impulse, but by a series of small things brought together."
+> "Be mindful. Be grateful. Be positive. Be true. Be kind."
 >
-> — Vincent van Gogh
+> — Roy T. Bennett
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
