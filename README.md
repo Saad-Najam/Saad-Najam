@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "Be mindful. Be grateful. Be positive. Be true. Be kind."
+> "Learn to sit back and observe, not everything needs a reaction."
 >
-> — Roy T. Bennett
+> — Unknown
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
