@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "Learn to sit back and observe, not everything needs a reaction."
+> "Freedom is the only worthy goal in life. It is won by disregarding things that lie beyond our control."
 >
-> — Unknown
+> — Epictetus
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
