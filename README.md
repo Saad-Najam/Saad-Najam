@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "Enthusiasm makes up for a host of deficiencies."
+> "Monsters are real, and ghosts are real too. They live inside us, and sometimes, they win."
 >
-> — Barack Obama
+> — Stephen King
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
