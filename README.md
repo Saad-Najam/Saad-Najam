@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "Monsters are real, and ghosts are real too. They live inside us, and sometimes, they win."
+> "The way to love anything is to realize that it may be lost."
 >
-> — Stephen King
+> — Gilbert Chesterton
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
