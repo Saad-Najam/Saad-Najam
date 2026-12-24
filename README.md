@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "The way to love anything is to realize that it may be lost."
+> "In the middle of chaos lies opportunity."
 >
-> — Gilbert Chesterton
+> — Bruce Lee
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
