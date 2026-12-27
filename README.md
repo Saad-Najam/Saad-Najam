@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "Trying to predict the future is like trying to drive down a country road at night with no lights while looking out the back window."
+> "Where there is no struggle, there is no strength."
 >
-> — Peter Drucker
+> — Oprah Winfrey
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
