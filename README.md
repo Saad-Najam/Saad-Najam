@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "Where there is no struggle, there is no strength."
+> "Remember, hope is a good thing, maybe the best of things."
 >
-> — Oprah Winfrey
+> — Stephen King
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
