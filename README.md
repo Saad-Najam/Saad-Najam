@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "Remember, hope is a good thing, maybe the best of things."
+> "The smallest of actions is always better than the noblest of intentions."
 >
-> — Stephen King
+> — Robin Sharma
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
