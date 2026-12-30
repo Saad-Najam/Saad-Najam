@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "The smallest of actions is always better than the noblest of intentions."
+> "The greatest enemy of knowledge is not ignorance, it's the illusion of knowledge."
 >
-> — Robin Sharma
+> — Stephen Hawking
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
