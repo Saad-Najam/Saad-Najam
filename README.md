@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "The greatest enemy of knowledge is not ignorance, it's the illusion of knowledge."
+> "Whatever you think the world is withholding from you, you are withholding from the world."
 >
-> — Stephen Hawking
+> — Eckhart Tolle
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
