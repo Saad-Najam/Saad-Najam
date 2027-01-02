@@ -71,9 +71,9 @@ I'm currently pursuing a **Bachelor of Computer Science (BCS)** at **FAST Nation
 
 ## 💬 AI Quote of the Day
 <!-- QUOTE:START -->
-> "Dreams are for dreamers. Goals are for achievers."
+> "True wisdom comes to each of us when we realize how little we understand about life, ourselves, and the world around us."
 >
-> — Arnold Schwarzenegger
+> — Socrates
 <!-- QUOTE:END -->
 
 <sub>↻ Refreshed daily by GitHub Actions</sub>
